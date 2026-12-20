@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page{size:1280px 720px;margin:0}body{margin:0;font-family:Arial,sans-serif;color:#14201c}
+section{width:1280px;height:720px;padding:64px 80px;box-sizing:border-box;page-break-after:always;background:#f7f8f5}
+h1{font-size:56px;line-height:1.1}h2{font-size:42px}p,li{font-size:26px;line-height:1.45}
+.big{font-size:72px;font-weight:700;color:#0a7a5c}.muted{color:#5a6a64}
+</style></head><body>
+<section><p class="muted">Dark Factory Hackathon with BAND</p><h1>Three-Agent Dark Factory Builds Exposure in Four Stages</h1><p>Planner, Builder and Checker seats in BAND built the Exposure service through four gated stages, each unlocked only after independent Checker probes passed.</p><p class="muted">Team Ivan JHENG - Antigravity ACP - gemini-4-neon - Node.js 24</p></section>
+<section><h2>Factory (25%)</h2><ul><li>Three generic mandates in mandates/: Planner owns scope and acceptance, Builder owns output, Checker only judges</li><li>Stage spec dispatched in the BAND room, then hands off: no hints, no hand-written code</li><li>Next stage dispatched only after the previous stage was accepted, prior stages zero diff</li></ul></section>
+<section><h2>Exposure score (30%)</h2><p class="big">4810 vs 9530</p><p>Stage 4 quarter loss against the starting policy, about 49.5% lower, with zero rule violations in Checker probes S4-P01 to S4-P09, including live takeover from Stage 3 and forced-kill WAL durability.</p></section>
+<section><h2>Agent Teamwork (25%)</h2><ul><li>Stage 1 accepted 2026-12-20 15:43 Taipei, Checker 14/14 plus forced-kill</li><li>Stage 2 accepted 16:12, Checker 9/9</li><li>Stage 3 accepted before 16:44, Checker 7/7</li><li>Stage 4 Checker PASS 17:14, Checker 9/9, clean tree</li></ul></section>
+<section><h2>App (20%)</h2><ul><li>stage-4/ zero-dependency Node service, 21 HTTP routes</li><li>Builder tests 13/15/12/13 across stages, rerun in cloud all PASS</li><li>Dashboard makes zero external requests, isolated run GET /health HTTP 200</li><li>Dockerfile and RUN.md in every stage for clean-container start</li></ul></section>
+<section><h2>Evidence</h2><ul><li>Public repo: README.md, FACTORY.md, mandates/, room.json, usage.json, stage-1/ to stage-4/</li><li>Seats ran Antigravity ACP, which does not appear in harness usage.json, so model and seat details are reported in FACTORY.md per the participant guide</li><li>Video shows the factory working in the BAND room</li></ul></section>
+</body></html>

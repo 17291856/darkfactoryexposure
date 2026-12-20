@@ -1,0 +1,168 @@
+Dark Factory Docker live verification (stage-1 gate + stage-4)
+Host: DESKTOP-TSICBFR (Ivan PC), Docker Desktop GUI integrated PowerShell terminal
+Method: read stage-1/RUN.md and stage-4/RUN.md on the PC, then ran the RUN.md docker build / docker run / curl /health commands for stage-1 first, then stage-4, sequentially on port 8080; each container removed with docker rm -f after its checks (images exposure-stage-1 / exposure-stage-4 and volumes exposure-stage-1-data / exposure-stage-4-data remain on the PC)
+Times below are Asia/Taipei (+08:00) as printed by the PC
+Verdict: PASS - stage-1 build exit 0, run exit 0, GET /health {"status":"ok"} HTTP 200; stage-4 build exit 0, run exit 0, GET /health {"status":"ok"} HTTP 200, GET /dashboard HTTP 200 15311 bytes; OVERALL_EXIT=0
+Caveat: docker build progress output was not captured through the PowerShell pipe (only start/end times and exit_code=0 were logged); container IDs, docker ps and docker logs output were captured in full
+Raw log from C:\Users\Ivan\docker-live-log.txt follows verbatim:
+
+Dark Factory Docker live verification
+Dark Factory Docker live verification
+2026-12-20 17:41:20 +08:00
+Client: Docker Engine - Community
+ Version:           29.10.2
+ API version:       1.57
+ Go version:        go1.27.5
+ Git commit:        57d3ebd
+ Built:             Thu Dec 10 20:28:42 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.103.0 (249122)
+ Engine:
+  Version:          29.10.2
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.5
+  Git commit:       d47b472
+  Built:            Thu Dec 10 20:26:38 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+docker_version_exit=0
+host: DESKTOP-TSICBFR
+result_dir: C:\Users\Ivan\Desktop\黑客松\band-work\result
+
+######## stage-1 dir=C:\Users\Ivan\Desktop\黑客松\band-work\result\stage-1 ########
+
+######## stage-4 dir=C:\Users\Ivan\Desktop\黑客松\band-work\result\stage-4 ########
+
+finished: 2026-12-20 17:41:37 +08:00
+OVERALL_EXIT=1
+DONE
+
+RETRY after function-name alias collision (R = Invoke-History alias); no docker command ran in the failed attempt
+host: DESKTOP-TSICBFR
+result_dir: C:\Users\Ivan\Desktop\黑客松\band-work\result
+
+######## stage-1 dir=C:\Users\Ivan\Desktop\黑客松\band-work\result\stage-1 ########
+
+=== stage-1 docker build ===
+> docker build -t exposure-stage-1 "C:\Users\Ivan\Desktop\黑客松\band-work\result\stage-1"
+start: 2026-12-20 17:41:52 +08:00
+exit_code=0
+end: 2026-12-20 17:42:12 +08:00
+
+=== stage-1 remove old container ===
+> docker rm -f exposure-stage-1
+start: 2026-12-20 17:42:12 +08:00
+exit_code=0
+end: 2026-12-20 17:42:13 +08:00
+
+=== stage-1 docker run ===
+> docker run -d --name exposure-stage-1 -e PORT=8080 -p 8080:8080 -v exposure-stage-1-data:/app/data exposure-stage-1
+start: 2026-12-20 17:42:13 +08:00
+4a2dafd286090b63b79f8d39b5a64633d564ecec16993b50d6ccf76da382cc0b
+exit_code=0
+end: 2026-12-20 17:42:13 +08:00
+health_ready_after_attempts=1 body={"status":"ok"}
+
+=== stage-1 curl /health ===
+> curl.exe -fsS -w "`nHTTP_STATUS:%{http_code}`n" http://127.0.0.1:8080/health
+start: 2026-12-20 17:42:15 +08:00
+{"status":"ok"}
+HTTP_STATUS:200
+exit_code=0
+end: 2026-12-20 17:42:15 +08:00
+
+=== stage-1 docker ps ===
+> docker ps --filter name=exposure-stage-1
+start: 2026-12-20 17:42:15 +08:00
+CONTAINER ID   IMAGE              COMMAND                   CREATED         STATUS         PORTS                                         NAMES
+4a2dafd28609   exposure-stage-1   "docker-entrypoint.s??   2 seconds ago   Up 2 seconds   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   exposure-stage-1
+exit_code=0
+end: 2026-12-20 17:42:15 +08:00
+
+=== stage-1 docker logs ===
+> docker logs exposure-stage-1
+start: 2026-12-20 17:42:15 +08:00
+Exposure Stage 1 server listening on http://0.0.0.0:8080 (db=/app/data/exposure.db)
+exit_code=0
+end: 2026-12-20 17:42:15 +08:00
+
+=== stage-1 cleanup docker rm -f ===
+> docker rm -f exposure-stage-1
+start: 2026-12-20 17:42:15 +08:00
+exposure-stage-1
+exit_code=0
+end: 2026-12-20 17:42:16 +08:00
+
+######## stage-4 dir=C:\Users\Ivan\Desktop\黑客松\band-work\result\stage-4 ########
+
+=== stage-4 docker build ===
+> docker build -t exposure-stage-4 "C:\Users\Ivan\Desktop\黑客松\band-work\result\stage-4"
+start: 2026-12-20 17:42:16 +08:00
+exit_code=0
+end: 2026-12-20 17:42:17 +08:00
+
+=== stage-4 remove old container ===
+> docker rm -f exposure-stage-4
+start: 2026-12-20 17:42:17 +08:00
+exit_code=0
+end: 2026-12-20 17:42:17 +08:00
+
+=== stage-4 docker run ===
+> docker run -d --name exposure-stage-4 -e PORT=8080 -p 8080:8080 -v exposure-stage-4-data:/app/data exposure-stage-4
+start: 2026-12-20 17:42:17 +08:00
+5752064aeb0a2c08da2fdec9a169c6078e87ce829c5d022f4889bfebbf57621c
+exit_code=0
+end: 2026-12-20 17:42:18 +08:00
+health_ready_after_attempts=1 body={"status":"ok"}
+
+=== stage-4 curl /health ===
+> curl.exe -fsS -w "`nHTTP_STATUS:%{http_code}`n" http://127.0.0.1:8080/health
+start: 2026-12-20 17:42:20 +08:00
+{"status":"ok"}
+HTTP_STATUS:200
+exit_code=0
+end: 2026-12-20 17:42:20 +08:00
+
+=== stage-4 curl /dashboard status ===
+> curl.exe -fsS -o NUL -w "HTTP_STATUS:%{http_code} BYTES:%{size_download}`n" http://127.0.0.1:8080/dashboard
+start: 2026-12-20 17:42:20 +08:00
+HTTP_STATUS:200 BYTES:15311
+exit_code=0
+end: 2026-12-20 17:42:20 +08:00
+
+=== stage-4 docker ps ===
+> docker ps --filter name=exposure-stage-4
+start: 2026-12-20 17:42:20 +08:00
+CONTAINER ID   IMAGE              COMMAND                   CREATED         STATUS         PORTS                                         NAMES
+5752064aeb0a   exposure-stage-4   "docker-entrypoint.s??   3 seconds ago   Up 2 seconds   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   exposure-stage-4
+exit_code=0
+end: 2026-12-20 17:42:20 +08:00
+
+=== stage-4 docker logs ===
+> docker logs exposure-stage-4
+start: 2026-12-20 17:42:20 +08:00
+Exposure Stage 4 server listening on http://0.0.0.0:8080 (db=/app/data/exposure.db)
+exit_code=0
+end: 2026-12-20 17:42:20 +08:00
+
+=== stage-4 cleanup docker rm -f ===
+> docker rm -f exposure-stage-4
+start: 2026-12-20 17:42:20 +08:00
+exposure-stage-4
+exit_code=0
+end: 2026-12-20 17:42:20 +08:00
+
+finished: 2026-12-20 17:42:20 +08:00
+OVERALL_EXIT=0
+DONE

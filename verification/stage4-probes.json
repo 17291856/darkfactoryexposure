@@ -1,0 +1,109 @@
+{
+  "baseUrl": "http://127.0.0.1:18093",
+  "timestamp": "2026-12-20T09:12:16.000Z",
+  "passed": 9,
+  "failed": 0,
+  "total": 9,
+  "verdict": "PASS",
+  "results": [
+    {
+      "id": "S4-P01",
+      "name": "Health",
+      "status": "PASS",
+      "durationMs": 231,
+      "detail": {
+        "elapsedMs": 231
+      }
+    },
+    {
+      "id": "S4-P02",
+      "name": "Amendments & Withdrawals",
+      "status": "PASS",
+      "durationMs": 57,
+      "detail": {
+        "amendmentsTested": 3,
+        "withdrawnChecks": 3
+      }
+    },
+    {
+      "id": "S4-P03",
+      "name": "Exploits Found Late",
+      "status": "PASS",
+      "durationMs": 31,
+      "detail": {
+        "sinceVerified": true,
+        "knownVisibilityVerified": true
+      }
+    },
+    {
+      "id": "S4-P04",
+      "name": "Exposures Over Time & Dynamic Rule 5",
+      "status": "PASS",
+      "durationMs": 28,
+      "detail": {
+        "dynamicRule5Directions": [
+          "tighten_50_to_95",
+          "loosen_95_to_30"
+        ]
+      }
+    },
+    {
+      "id": "S4-P05",
+      "name": "Late Scans",
+      "status": "PASS",
+      "durationMs": 28,
+      "detail": {
+        "boundaryAccepted": 6,
+        "boundaryRejected": 5,
+        "bridgedTo": 6,
+        "splitReopenedAt": 20
+      }
+    },
+    {
+      "id": "S4-P06",
+      "name": "Reading What Was Known (`known`)",
+      "status": "PASS",
+      "durationMs": 29,
+      "detail": {
+        "knownMilestonesVerified": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "invalidKnownCases": 12
+      }
+    },
+    {
+      "id": "S4-P07",
+      "name": "Accepted Risk, Failed Upgrades & Quarter Loss",
+      "status": "PASS",
+      "durationMs": 86,
+      "detail": {
+        "failedUpgradeReplanned": true,
+        "serviceLoss": 4810,
+        "startingPolicyLoss": 9530
+      }
+    },
+    {
+      "id": "S4-P08b",
+      "name": "Stage-4 State Transfer & Tamper Rejection",
+      "status": "PASS",
+      "durationMs": 28,
+      "detail": {
+        "exportBytes": 4637
+      }
+    },
+    {
+      "id": "S4-P09a",
+      "name": "Stage 1–3 Regression & 55-Way Concurrency",
+      "status": "PASS",
+      "durationMs": 68,
+      "detail": {
+        "totalConcurrent": 55,
+        "totalElapsedMs": 49,
+        "maxLatencyMs": 44.8
+      }
+    }
+  ]
+}

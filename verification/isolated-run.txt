@@ -1,0 +1,10 @@
+Dark Factory isolated run (cloud, no Docker)
+Sun Dec 20 09:23:50 UTC 2026
+v24.22.1
+/bin/bash: line 1: docker: command not found
+docker: unavailable in cloud VM
+GET /health:
+{"status":"ok"}
+HTTP 200
+GET /dashboard bytes:
+15311

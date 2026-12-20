@@ -1,0 +1,14 @@
+{
+  "name": "exposure-stage-1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Exposure Stage 1 HTTP Backend Service (zero external dependencies, Node.js 24 + built-in node:sqlite)",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  }
+}

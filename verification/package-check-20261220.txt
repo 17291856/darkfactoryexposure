@@ -1,0 +1,36 @@
+PASS 存在 README.md
+PASS 存在 FACTORY.md
+PASS 存在 STATUS.md
+PASS 存在 ASSEMBLY.md
+PASS 存在 mandates/planner.md
+PASS 存在 mandates/builder.md
+PASS 存在 mandates/checker.md
+PASS 存在 room.json
+PASS 存在 usage.json
+PASS 存在 darkfactory-deck.md
+PASS 存在 darkfactory-deck.pdf
+PASS 存在 youtube-script.md
+PASS 存在 submission-checklist.md
+PASS room.json JSON 合法
+PASS usage.json JSON 合法
+PASS mandate planner 載明 harness/model/effort
+PASS mandate planner 無題目專屬詞彙
+PASS mandate builder 載明 harness/model/effort
+PASS mandate builder 無題目專屬詞彙
+PASS mandate checker 載明 harness/model/effort
+PASS mandate checker 無題目專屬詞彙
+PASS 標題不超過 80 字元
+PASS 摘要不超過 280 字元
+PASS 四軸齊全
+PASS PDF 檔頭正確
+PASS PDF 不超過 50 MB
+PASS stage-1/ 產出存在（官方必備）
+PASS stage-1/RUN.md 存在
+PASS stage-2/ 產出存在（選填）
+PASS stage-3/ 產出存在（選填）
+PASS stage-4/ 產出存在（選填）
+PASS 無疑似 credential（命中 []）
+PASS Markdown 無中文句號（命中 []）
+WARN room.json 仍為佔位（交件前須換真檔）
+WARN usage.json 仍為佔位（交件前須換真檔）
+合計 PASS 33 WARN 2 FAIL 0

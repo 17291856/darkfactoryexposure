@@ -1,0 +1,12 @@
+Dark Factory harness check
+Collected: 2026-12-20 17:24 Asia/Taipei
+Source: BAND room observation + mandates + Checker verdicts (not a harness-exported file)
+
+planner: handle a0902028305/planner, Antigravity ACP, gemini-4-neon, Effort default, Connected
+builder: handle a0902028305/builder, Antigravity ACP, gemini-4-neon, Effort default, Connected
+checker: handle a0902028305/checker, Antigravity ACP, gemini-4-neon, Effort default, Connected
+Working directory (all): C:\Users\Ivan\Desktop\黑客松
+Stage commits: stage-1 cf4962529e3b65e6841504bfae646d7993662914, stage-2 6b5a0422a2e29bc24706f9947206fadf2a328db1, stage-3 cbcdd1ab2cde5b94733965c426803c096e8b098c, stage-4 ef1030a5be4de3dcbcc277d5616e03a850873e00
+Checker probes: stage-1 14/14 PASS + forced-kill, stage-2 S2-P01..P09 PASS, stage-3 S3-P01..P07 PASS, stage-4 S4-P01..P09 PASS
+Cloud re-run tests (Node v24.22.1): stage-1 13/13, stage-2 15/15, stage-3 12/12, stage-4 13/13
+Caveat: live Docker unverified (host daemon stopped, cloud VM has no docker); official room.json/usage.json exports still missing

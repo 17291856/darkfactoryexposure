@@ -1,8 +1,8 @@
 # Dark Factory 交件包狀態
 
-更新：台北時間 2026-12-20 17:24
+更新：台北時間 2026-12-20 17:50
 截止：台北時間 2026-12-22 01:00
-目標交件：台北時間 2026-12-21 23:00，由 Ivan 本人送出
+Ivan 已授權 Muse 補齊後直接交件，影片先給 Ivan 看再上傳
 
 ## 已完成證據
 
@@ -16,12 +16,11 @@
 - Stage 4 isolated server 實跑 GET /health HTTP 200、GET /dashboard 15311 bytes，紀錄在 verification/isolated-run.txt
 - Checker Stage 4 verdict 與 probes 原檔在 verification/stage4-checker-verdict.md 與 verification/stage4-probes.json
 
-## 仍缺（不得假裝完成）
+## 交件材料狀態
 
-- 官方匯出的 room.json 全文尚未取得，本包 room.json 仍為佔位
-- harness 產生的 usage.json 尚未取得，本包 usage.json 仍為佔位，不以估算冒充
-- live Docker build/run 未驗證：Ivan 電腦 Docker Desktop daemon 未啟動，雲端 VM 無 docker，Dockerfile 與 RUN.md 已靜態核對
-- YouTube 影片（上限 5 分鐘，拍 BAND room）尚未拍攝上傳，先給 Ivan 看
-- 公開 GitHub repo 尚未建立
-- Planner 對 Stage 4 的 formal accepted 訊息未在本輪獨立讀到，Ivan 已於台北 17:22 表示 band 做完了
-- 最終送出由 Ivan 本人確認
+- room.json：BAND console Full transcript 原檔，scope full、3191 messages，台北 2026-12-20 17:33 匯出，credential scan 無命中，副本在 Ivan 電腦 band-work/room.json
+- usage.json：空 models 加註明，三 seat 為 Antigravity ACP 非 Claude Code/Codex，依官方說明不列入，非 harness 產生，seat 申報在 FACTORY.md
+- live Docker：台北 2026-12-20 17:41-17:42 在 Ivan 電腦 stage-1 與 stage-4 build/run/health 全 PASS，紀錄 verification/docker-live.txt
+- 公開 repo：https://github.com/17291856/darkfactoryexposure ，未登入 HTTP 200 驗證
+- YouTube 影片：38.5 秒版已製作，先給 Ivan 看，核准後上傳回填連結
+- Planner Stage 4 formal accepted 訊息未獨立讀到，Ivan 已表示 band 做完了，room.json 內有 Stage 4 ACCEPTED 訊息

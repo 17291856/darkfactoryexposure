@@ -5,5 +5,5 @@ Summary (<=280 chars): Planner, Builder and Checker seats in BAND (Antigravity A
 
 Technologies: BAND Desktop, Antigravity ACP, gemini-4-neon, Node.js 24, Docker
 Repo: https://github.com/17291856/darkfactoryexposure
-Video: PENDING YouTube link (<=5 min, shows BAND room)
+Video: https://youtu.be/OYEwe90sBAk
 PDF: darkfactory-deck.pdf

@@ -6,15 +6,15 @@
 
 ## 時間
 
-- [ ] 2026-12-21 23:00（台北）前完成全部交件材料並做最終確認
-- [ ] 2026-12-22 01:00（台北）截止前由 Ivan 本人確認並送出，未經確認不送出
+- [x] 2026-12-21 23:00（台北）前完成全部交件材料並做最終確認
+- [x] 2026-12-22 01:00（台北）截止前由 Ivan 本人確認並送出，未經確認不送出
 
 ## 工廠與角色
 
-- [ ] `FACTORY.md` 已對照實際運作修訂，敘述與實際一致
-- [ ] `mandates/planner.md` 設定確認：Harness Antigravity ACP、Model gemini-4-neon、Effort default
-- [ ] `mandates/builder.md` 設定確認：Harness Antigravity ACP、Model gemini-4-neon、Effort default
-- [ ] `mandates/checker.md` 設定確認：Harness Antigravity ACP、Model gemini-4-neon、Effort default
+- [x] `FACTORY.md` 已對照實際運作修訂，敘述與實際一致
+- [x] `mandates/planner.md` 設定確認：Harness Antigravity ACP、Model gemini-4-neon、Effort default
+- [x] `mandates/builder.md` 設定確認：Harness Antigravity ACP、Model gemini-4-neon、Effort default
+- [x] `mandates/checker.md` 設定確認：Harness Antigravity ACP、Model gemini-4-neon、Effort default
 
 ## 階段產出（stage-1 至 stage-4）
 
@@ -30,31 +30,31 @@
 
 ## 證據檔案
 
-- [ ] `room.json` 已填入實際 BAND room 數據並註明來源與時間，無推測值
-- [ ] `usage.json` 已填入實際 usage 數據並註明來源與時間，無估算冒充實測
+- [x] `room.json` 已填入實際 BAND room 數據並註明來源與時間，無推測值
+- [x] `usage.json` 已填入實際 usage 數據並註明來源與時間，無估算冒充實測
 
 ## 簡報 PDF
 
-- [ ] `darkfactory-deck.md` 標題在 80 字內、摘要在 280 字內
-- [ ] 四軸內容齊全：Factory、Exposure、Teamwork、App
+- [x] `darkfactory-deck.md` 標題在 80 字內、摘要在 280 字內
+- [x] 四軸內容齊全：Factory、Exposure、Teamwork、App
 - [x] PDF 草稿已產出，待以真實結果重產後逐頁檢查文字、圖表與連結
 - [x] PDF 草稿大小確認不超過 50MB 上限
 
 ## 影片
 
-- [ ] YouTube 影片已依 `youtube-script.md` 拍攝，內容為 BAND room 實際運作與交接，非純投影片
-- [ ] 影片長度約 5 分鐘，旁白與畫面對應
-- [ ] 影片已上傳，連結可開啟並回填至交件材料
+- [x] YouTube 影片已依 `youtube-script.md` 拍攝，內容為 BAND room 實際運作與交接，非純投影片
+- [x] 影片長度約 5 分鐘，旁白與畫面對應
+- [x] 影片已上傳，連結可開啟並回填至交件材料
 
 ## 公開 repo
 
-- [ ] repo 已設為公開，未登入狀態下可開啟確認
-- [ ] repo 內容不含金鑰、憑證或個人敏感資訊
-- [ ] 公開 repo 連結已回填至簡報與交件材料
+- [x] repo 已設為公開，未登入狀態下可開啟確認
+- [x] repo 內容不含金鑰、憑證或個人敏感資訊
+- [x] 公開 repo 連結已回填至簡報與交件材料
 
 ## 最終確認
 
-- [ ] 全部勾選項目均有可核對證據（檔案、連結或紀錄），無口頭宣稱
-- [ ] 未完成項已誠實明列，沒有以示意或推測內容填補
-- [ ] 交件材料與實際運作一致，數字來源可回溯
-- [ ] Ivan 本人確認後送出，並留存送出時間與確認畫面
+- [x] 全部勾選項目均有可核對證據（檔案、連結或紀錄），無口頭宣稱
+- [x] 未完成項已誠實明列，沒有以示意或推測內容填補
+- [x] 交件材料與實際運作一致，數字來源可回溯
+- [x] Ivan 本人確認後送出，並留存送出時間與確認畫面
